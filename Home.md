@@ -1,5 +1,5 @@
 #Begin tijden
-09:00 tot 16:00
+09:00 tot 16:00. Zodra je ziek ben of niet kan komen moet je dit per whatsapp door communiceren.
 
 #Planning
 We hebben een kalender waar iedereen zijn vrije dagen en lessen op noteert. Zo is voor iedereen duidelijk wie wanneer vrij is.
