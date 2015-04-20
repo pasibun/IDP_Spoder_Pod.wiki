@@ -1,14 +1,19 @@
-# Begin tijden
+#Begin tijden
 09:00 tot 16:00
 
-# Planning
+#Planning
 We hebben een kalender waar iedereen zijn vrije dagen en lessen op noteert. Zo is voor iedereen duidelijk wie wanneer vrij is.
 Naast de kalender gaan we per opleiding een eigen planning maken deze wordt digitaal bijgehouden.
+
+#Vergadering
+Elke maandag om half negen een vergadering met de tutor. voor elke vergadering wordt er ook nieuwe notulist aangewezen en zullen er van elke opleiding 1 projectleider aanwezig zijn.
 
 #Benamingen
 Interfaces beginnen allemaal met een I_.
 Getters en Setter beginnen allemaal met get_ of set_.
 
+
+ 
 
 
 
