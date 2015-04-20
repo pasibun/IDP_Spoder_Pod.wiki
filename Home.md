@@ -13,7 +13,16 @@ Interfaces beginnen allemaal met een I_.
 Getters en Setter beginnen allemaal met get_ of set_.
 
 
- 
-
+#Discussiepunten Informatica
+* Keuze type tablet/smartphone (iOS, Android, Windows phone)
+* Keuze tablet/spin communicatie
+* Keuze app/webapp
+* Keuze software ontwikkelings technieken
+* Keuze methode 
+* Keuze taal
+* Keuze tools 
+* Keuze vormgeving applicatie
+* Keuze onderzoeksresultaten voor tonen van “gezondheid” van de spoderBot, inclusief batterij
+* Keuze of logdata in een file of database komt. 
 
 
