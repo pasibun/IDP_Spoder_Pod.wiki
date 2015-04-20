@@ -1,0 +1,14 @@
+# Begin tijden
+09:00 tot 16:00
+
+# Planning
+We hebben een kalender waar iedereen zijn vrije dagen en lessen op noteert. Zo is voor iedereen duidelijk wie wanneer vrij is.
+Naast de kalender gaan we per opleiding een eigen planning maken deze wordt digitaal bijgehouden.
+
+#Benamingen
+Interfaces beginnen allemaal met een I_.
+Getters en Setter beginnen allemaal met get_ of set_.
+
+
+
+
