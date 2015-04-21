@@ -15,12 +15,17 @@ Getters en Setter beginnen allemaal met get_ of set_.
 
 #Discussiepunten Informatica
 * Keuze type tablet/smartphone (iOS, Android, Windows phone)
+  - We hebben gekozen voor Android omdat de meeste mensen van onze groep een Android apparaat heeft.
 * Keuze tablet/spin communicatie
+  -
 * Keuze app/webapp
 * Keuze software ontwikkelings technieken
+  -Eclipse Luna omdat Lukas dit wilt.
 * Keuze methode 
 * Keuze taal
+  -Java, C++, HTML, jquery
 * Keuze tools 
+  -
 * Keuze vormgeving applicatie
 * Keuze onderzoeksresultaten voor tonen van “gezondheid” van de spoderBot, inclusief batterij
 * Keuze of logdata in een file of database komt. 
