@@ -17,21 +17,21 @@ Getters en Setter beginnen allemaal met get_ of set_.
 * Keuze type tablet/smartphone (iOS, Android, Windows phone)
   - We gaan een webapp maken
 * Keuze tablet/spin communicatie
-  -JSON omdat het een brede ondersteuning heeft
+  - JSON omdat het een brede ondersteuning heeft
 * Keuze app/webapp
-  -webapp omdat we dan voor alle apparaten dit onderdeel kunnen maken zonder meerdere app's te maken.
+  - webapp omdat we dan voor alle apparaten dit onderdeel kunnen maken zonder meerdere app's te maken.
 * Keuze software ontwikkelings-technieken
-  -UML, OO
+  - UML, OO
 * Keuze methode 
-  -Scrum omdat dit moet van school.
+  - Scrum omdat dit moet van school.
 * Keuze taal
-  -Java, C++, HTML, jquery, PHP, CSS
+  - Java, C++, HTML, jquery, PHP, CSS
 * Keuze tools 
-  -Eclipse Luna, Notepad++, Github, Source tree, Dropbox
+  - Eclipse Luna, Notepad++, Github, Source tree, Dropbox
 * Keuze vormgeving applicatie
   - nnb
 * Keuze onderzoeksresultaten voor tonen van “gezondheid” van de spoderBot, inclusief batterij
   - nnb
 * Keuze of logdata in een file of database komt. 
-  -Onze Eerste keuze zou een file worden maar dit is nog niet bekend.
+  - Onze Eerste keuze zou een file worden maar dit is nog niet bekend.
 
