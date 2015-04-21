@@ -33,5 +33,5 @@ Getters en Setter beginnen allemaal met get_ of set_.
 * Keuze onderzoeksresultaten voor tonen van “gezondheid” van de spoderBot, inclusief batterij
   - nnb
 * Keuze of logdata in een file of database komt. 
-  - Onze Eerste keuze zou een file worden maar dit is nog niet bekend.
+  - Onze eerste keuze zou een file worden maar dit is nog niet bekend.
 
