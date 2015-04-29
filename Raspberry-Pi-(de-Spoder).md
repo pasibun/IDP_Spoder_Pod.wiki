@@ -2,11 +2,11 @@
 Het ip adres van de raspberry pi is (nu nog niet static. Dus onbekend)
 Om in te loggen gebruik je de volgende gegevens:
 - Username: pi
-- Password: <vraag bij Informatica> 
+- Password: _vraag bij Informatica_ 
 
 #Project
 
-<projectlocatie is nog niet bekend>
+_projectlocatie is nog niet bekend_
 
 #Opstarten Project
 
