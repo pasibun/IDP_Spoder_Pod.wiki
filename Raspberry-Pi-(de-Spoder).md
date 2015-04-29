@@ -10,6 +10,11 @@ Dit is alleen via de command terminal uit te voeren!
 Commando voor bestandsoverdracht is daarna:
 - "bestandsnaam+extension pi@-ipadress-: "
 
+Zo willen we bijvoorbeeld een jpg genaamd Pikachu overbrengen naar onze raspberry pi, de commando in de command terminal van windows zou er dan zo uit moeten zien:
+- pscp.exe Pikachu.jpg pi@141.252.146.10:
+
+
+
 #Project
 
 _projectlocatie is nog niet bekend_
