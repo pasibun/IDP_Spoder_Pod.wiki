@@ -4,12 +4,19 @@ Om in te loggen gebruik je de volgende gegevens:
 - Username: pi
 - Password: _vraag bij Informatica_ 
 
+#Overdracht 
+Om een bestand te overbrengen heb je pscp.exe nodig. 
+Dit is alleen via de command terminal uit te voeren! 
+Commando voor bestandsoverdracht is daarna:
+- "bestandsnaam+extension pi@-ipadress-: "
+
 #Project
 
 _projectlocatie is nog niet bekend_
 
 #Opstarten Project
 
-<script moet nog geschreven worden>
+_script moet nog geschreven worden_
 
 #Overige Commands
+
