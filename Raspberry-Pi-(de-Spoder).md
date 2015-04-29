@@ -1,8 +1,7 @@
 #Verbinding maken
-
 Het ip adres van de raspberry pi is (nu nog niet static. Dus onbekend)
 Om in te loggen gebruik je de volgende gegevens:
-Username: pi<br>
+Username: pi
 Password: <vraag bij Informatica> 
 
 #Project
