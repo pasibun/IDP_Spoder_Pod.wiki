@@ -5,6 +5,8 @@
 We hebben een kalender waar iedereen zijn vrije dagen en lessen op noteert. Zo is voor iedereen duidelijk wie wanneer vrij is.
 Naast de kalender gaan we per opleiding een eigen planning maken deze wordt digitaal bijgehouden.
 
+Daarnaast is er een Scrumbord in gebruik waarop taken staan die binnen een sprint moeten worden gedaan.
+
 #Vergadering
 Elke maandag om half negen een vergadering met de tutor. voor elke vergadering wordt er ook nieuwe notulist aangewezen en zullen er van elke opleiding 1 projectleider aanwezig zijn.
 
