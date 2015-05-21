@@ -1,5 +1,7 @@
+Helemaal niks jonge. 
+
 #Informatica
-- Ballon
+- 
 
 #Electro Techniek
 - 
