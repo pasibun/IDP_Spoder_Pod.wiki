@@ -13,7 +13,7 @@ Elke maandag om half negen een vergadering met de tutor. voor elke vergadering w
 #Benamingen
 Interfaces beginnen allemaal met een I_.
 Getters en Setter beginnen allemaal met get_ of set_.
-
+Components beginnen met een C. 
 
 #Discussiepunten Informatica
 * Keuze type tablet/smartphone (iOS, Android, Windows phone)
