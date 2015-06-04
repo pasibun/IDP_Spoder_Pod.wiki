@@ -10,5 +10,5 @@ Omdat dit om bewegingen gaat, wordt het type 1 aangewezen. Omdat het om servo nu
 
 We beginnen door simpel eerst de methode L_Encoder.addData aan te roepen. Deze neemt de voorgedeclareerde waardes als argumenten. Hierdoor ziet het er hierna uit als : <br>
 
-L_Encoder.addData(1, 11, 70);
+L_Encoder.addData(1, 11, 70);<br>
 _Omdat de methode een byte, byte en short neemt moeten deze vooraf hiernaar gecast worden. In dit geval is dat al gedaan._
