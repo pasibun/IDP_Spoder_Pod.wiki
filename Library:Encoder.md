@@ -12,3 +12,10 @@ We beginnen door simpel eerst de methode L_Encoder.addData aan te roepen. Deze n
 
 L_Encoder.addData(1, 11, 70);<br>
 _Omdat de methode een byte, byte en short neemt moeten deze vooraf hiernaar gecast worden. In dit geval is dat al gedaan._
+
+Omdat dit maar één keer een data pakket gestuurd hoeft te worden, hoeft ook maar één keer addData aangeroepen te worden. Anders moet er met de overige waardes nogmaals addData aangeroepen worden zodat ze worden toegevoegd het bericht. 
+
+Nadat alles is toegevoegd, wordt met L_Encoder.prepMsg(destination) het bericht afgemaakt. Deze methode zorgt ervoor dat alle lege bytes worden omgezet in een waarde, met behulp van COBS. daarna wordt er een lege byte aan het einde toegevoegd, de destination op de tweede index en uiteindelijk wordt de checksum aan het begin gezet. 
+
+Ons bericht kan worden opgehaald met behulp van L_Encoder.getMsgs();  Deze kan dan naar het bestand worden geschreven. 
+
