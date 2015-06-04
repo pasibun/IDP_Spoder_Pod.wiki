@@ -1,2 +1,23 @@
-Er wordt gebruik gemaakt van verschillende libraries om de code in op te slaan die invloed hebben op het externe bestand ttyAMA0. In dit bestand wordt informatie heen en weer gespeeld tussen arduino en services die de informatie willen halen. 
+Er wordt gebruik gemaakt van verschillende libraries om de code in op te slaan die invloed hebben op het externe bestand 'ttyAMA0'. In dit bestand wordt informatie heen en weer gespeeld tussen arduino en de services die informatie ophalen. 
 
+Elk bericht bestaat uit minimaal 4 bytes(8 bits aan informatie), met daarnaast per data pakket 4 extra bytes.
+De 4 minimale bytes zijn voor:
+1. Checksum; Om ervoor te zorgen dat het bericht correct is.
+2. Destination; Bestemming van het bericht
+3. COBS byte; één-na-laatste byte die aangeeft hoeveel index-waardes terug er een lege byte is.
+4. Zero byte; geeft het einde van een bericht aan.
+
+De bytes in een data pakket zijn:
+1. Type; Wat voor type bericht het is. Zie Sensor Service voor de verschillende waardes.
+2. Id; Op welke servo, sensor of ander onderdeel de data betrekking heeft.
+3. Het laatste deel van een short.  
+4. Het eerste deel van een short. Dit kan een terugkomende afstandswaarde van de afstandssensor zijn, of het aantal graden dat naar een servo wordt gestuurd. 
+
+#Library:Encoder
+In de encoder klasse wordt data versleuteld naar een formaat die leesbaar is door de Arduino. 
+Voor elke pakket aan data, dat naar elk onderdeel kan worden verstuurd, kan er data aan het bericht worden toegevoegd.
+
+Een voorbeeld van het versleutelen van het bericht:
+De Movement service wil naar drie de linker voorpoot sturen dat hij een stap moet zetten. 
+
+Omdat dit om bewegingen gaat, wordt krijgt de type variabele in het bericht, dat voor movement zorgt.
