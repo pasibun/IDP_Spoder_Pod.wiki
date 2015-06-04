@@ -13,7 +13,7 @@ De bytes in een data pakket zijn:<br>
 3. Het laatste deel van een short. <br>
 4. Het eerste deel van een short. Dit kan een terugkomende afstandswaarde van de afstandssensor zijn, of het aantal graden dat naar een servo wordt gestuurd. <br>
 
-#Library:Encoder
+##Library:Encoder
 In de encoder klasse wordt data versleuteld naar een formaat die leesbaar is door de Arduino. 
 Voor elke pakket aan data, dat naar elk onderdeel kan worden verstuurd, kan er data aan het bericht worden toegevoegd.
 
