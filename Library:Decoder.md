@@ -19,22 +19,20 @@ Om de data in readList verder te ontcijferen, wordt L_Decoder.recieveMsg(readLis
 Hier zien we een lijst van bytes, met daarachter wat het inhoudt.
 haalt eerste de cobsbytes eruit. Dit wordt gedaan door naar de een-na-laatste byte te kijken. Deze geeft aan hoeveel terug er een lege byte is. In dit geval is het patroon 2-4-2. De laatste cobsbyte in het patroon wijst naar een index VOOR het bericht. Elke cobsbyte wordt naar zijn oorsprongkelijke 0 gezet.
 
-De data ziet er hierna uit als dit:
-
-00000011: 3 (checksum)
-00000000: 0 (destination)
-00000011: 3 (type)
-00000001: 1 (id)
-00000100: 0 (short)
-01111000: 120 (short)
-00000010: 0 (cobsbyte)
-00000000: 0 (zero)
+De data ziet er hierna uit als dit:<br>
+00000011: 3 (checksum)<br>
+00000000: 0 (destination)<br>
+00000011: 3 (type)<br>
+00000001: 1 (id)<br>
+00000100: 0 (short)<br>
+01111000: 120 (short)<br>
+00000010: 0 (cobsbyte)<br>
+00000000: 0 (zero)<br>
 
 Hierna wordt de checksum gecontroleerd. Dit is het optellen van alle waardes in het bericht. Als deze niet goed is, wordt het bericht weggegooid. Anders worden alle waardes van het data pakket eruit gehaald. Dat zijn:
-
-00000011: 3 (type)
-00000001: 1 (id)
-00000100: 0 (short)
-01111000: 120 (short)
+00000011: 3 (type)<br>
+00000001: 1 (id)<br>
+00000100: 0 (short)<br>
+01111000: 120 (short)<br>
 
 Deze worden in een lijst met objecten genamd DataPackage gezet. Elk van deze objecten heeft een getter die deze data kan geven aan iedereen die hier om vraagt. 
