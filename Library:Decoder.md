@@ -3,19 +3,19 @@ De data komt uit hetzelfde bestand waarnaaa geschreven wordt, namelijk ttyAMA0. 
 
 Met behulp van deze data kunnen er beslisingen worden gemaakt door andere services, zoals de AI service. 
 
-Een voorbeeld van het oncijferen van een bericht:
+Een voorbeeld van het oncijferen van een bericht:<br>
 **De sensorservice leest de berichten die binnenkomen uit het bestand. Er is L_FileAction.read() aangeroepen en de binnengekomen data is gezet in de var readList.**
 
-Om de data in readList verder te ontcijferen, wordt L_Decoder.recieveMsg(readList) aangeroepen. Als we de data printen, zien we de volgende data:
-00000011: 3 (checksum)
-00000010: 2 (destination)
-00000011: 3 (type)
-00000001: 1 (id)
-00000100: 4 (short)
-01111000: 120 (short)
-00000010: 2 (cobsbyte)
-00000000: 0 (zero)
-
+Om de data in readList verder te ontcijferen, wordt L_Decoder.recieveMsg(readList) aangeroepen. Als we de data printen, zien we de volgende data:<br>
+00000011: 3 (checksum)<br>
+00000010: 2 (destination)<br>
+00000011: 3 (type)<br>
+00000001: 1 (id)<br>
+00000100: 4 (short)<br>
+01111000: 120 (short)<br>
+00000010: 2 (cobsbyte)<br>
+00000000: 0 (zero)<br>
+<br>
 Hier zien we een lijst van bytes, met daarachter wat het inhoudt.
 haalt eerste de cobsbytes eruit. Dit wordt gedaan door naar de een-na-laatste byte te kijken. Deze geeft aan hoeveel terug er een lege byte is. In dit geval is het patroon 2-4-2. De laatste cobsbyte in het patroon wijst naar een index VOOR het bericht. Elke cobsbyte wordt naar zijn oorsprongkelijke 0 gezet.
 
