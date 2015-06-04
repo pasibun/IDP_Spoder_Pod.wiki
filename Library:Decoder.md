@@ -29,7 +29,7 @@ De data ziet er hierna uit als dit:<br>
 00000010: 0 (cobsbyte)<br>
 00000000: 0 (zero)<br>
 
-Hierna wordt de checksum gecontroleerd. Dit is het optellen van alle waardes in het bericht. Als deze niet goed is, wordt het bericht weggegooid. Anders worden alle waardes van het data pakket eruit gehaald. Dat zijn:
+Hierna wordt de checksum gecontroleerd. Dit is het optellen van alle waardes in het bericht. Als deze niet goed is, wordt het bericht weggegooid. Anders worden alle waardes van het data pakket eruit gehaald. Dat zijn:<br>
 00000011: 3 (type)<br>
 00000001: 1 (id)<br>
 00000100: 0 (short)<br>
