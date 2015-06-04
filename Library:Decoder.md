@@ -4,7 +4,7 @@ De data komt uit hetzelfde bestand waarnaaa geschreven wordt, namelijk ttyAMA0. 
 Met behulp van deze data kunnen er beslisingen worden gemaakt door andere services, zoals de AI service. 
 
 Een voorbeeld van het oncijferen van een bericht:<br>
-**De sensorservice leest de berichten die binnenkomen uit het bestand. Er is L_FileAction.read() aangeroepen en de binnengekomen data is gezet in de var readList.**
+**De sensorservice leest de berichten die binnenkomen uit het bestand. Er is L_FileAction.read() aangeroepen en de binnengekomen data is gezet in de bytelijst readList.**
 
 Om de data in readList verder te ontcijferen, wordt L_Decoder.recieveMsg(readList) aangeroepen. Als we de data printen, zien we de volgende data:<br>
 00000011: 3 (checksum)<br>
