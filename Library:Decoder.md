@@ -1,0 +1,40 @@
+In de decoder klasse wordt versleutelde data leesbaar gemaakt. 
+De data komt uit hetzelfde bestand waarnaaa geschreven wordt, namelijk ttyAMA0. Deze data komt vant de verschillende componenten op de spin, zoals de servos, de afstandsmeter of de gyroscoop. 
+
+Met behulp van deze data kunnen er beslisingen worden gemaakt door andere services, zoals de AI service. 
+
+Een voorbeeld van het oncijferen van een bericht:
+**De sensorservice leest de berichten die binnenkomen uit het bestand. Er is L_FileAction.read() aangeroepen en de binnengekomen data is gezet in de var readList.**
+
+Om de data in readList verder te ontcijferen, wordt L_Decoder.recieveMsg(readList) aangeroepen. Als we de data printen, zien we de volgende data:
+00000011: 3 (checksum)
+00000010: 2 (destination)
+00000011: 3 (type)
+00000001: 1 (id)
+00000100: 4 (short)
+01111000: 120 (short)
+00000010: 2 (cobsbyte)
+00000000: 0 (zero)
+
+Hier zien we een lijst van bytes, met daarachter wat het inhoudt.
+haalt eerste de cobsbytes eruit. Dit wordt gedaan door naar de een-na-laatste byte te kijken. Deze geeft aan hoeveel terug er een lege byte is. In dit geval is het patroon 2-4-2. De laatste cobsbyte in het patroon wijst naar een index VOOR het bericht. Elke cobsbyte wordt naar zijn oorsprongkelijke 0 gezet.
+
+De data ziet er hierna uit als dit:
+
+00000011: 3 (checksum)
+00000000: 0 (destination)
+00000011: 3 (type)
+00000001: 1 (id)
+00000100: 0 (short)
+01111000: 120 (short)
+00000010: 0 (cobsbyte)
+00000000: 0 (zero)
+
+Hierna wordt de checksum gecontroleerd. Dit is het optellen van alle waardes in het bericht. Als deze niet goed is, wordt het bericht weggegooid. Anders worden alle waardes van het data pakket eruit gehaald. Dat zijn:
+
+00000011: 3 (type)
+00000001: 1 (id)
+00000100: 0 (short)
+01111000: 120 (short)
+
+Deze worden in een lijst met objecten genamd DataPackage gezet. Elk van deze objecten heeft een getter die deze data kan geven aan iedereen die hier om vraagt. 
