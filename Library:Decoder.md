@@ -1,5 +1,5 @@
 In de decoder klasse wordt versleutelde data leesbaar gemaakt. 
-De data komt uit hetzelfde bestand waarnaaa geschreven wordt, namelijk ttyAMA0. Deze data komt van de verschillende componenten op de spin, zoals de servos, de afstandsmeter of de gyroscoop. 
+De data komt uit hetzelfde bestand waarnaar geschreven wordt, namelijk ttyAMA0. Deze data komt van de verschillende componenten op de spin, zoals de servos, de afstandsmeter of de gyroscoop. 
 
 Met behulp van deze data kunnen er beslisingen worden gemaakt door andere services, zoals de AI service. 
 
