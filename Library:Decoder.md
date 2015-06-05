@@ -35,4 +35,4 @@ Hierna wordt de checksum gecontroleerd. Dit is het optellen van alle waardes in 
 00000100: 0 (short)<br>
 01111000: 120 (short)<br>
 
-Deze worden in een lijst met objecten genamd DataPackage gezet. Elk van deze objecten heeft een getter die deze data kan geven aan iedereen die hier om vraagt. 
+Deze worden in een lijst met objecten genaamd DataPackage gezet. Elk van deze objecten heeft een getter die deze data kan geven aan iedereen die hier om vraagt. 
