@@ -30,4 +30,5 @@ De SensorService leest een bestand uit die wordt gevuld op de Adruino. Aan de ha
 **SensorService -> RouterServise -> VisionService**     
 **SensorService -> RouterService -> AIService**     
 **AIService -> RouterService -> MovementService**       
+
 **SensorService -> RouterServise -> Logger -> HTTPService**    
