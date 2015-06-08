@@ -27,7 +27,7 @@ De controlService controleert in welke modes de spin zit.
 
 ## SensorService 
 De SensorService leest een bestand uit die wordt gevuld op de Adruino. Aan de hand van de data wordt er bepaald waar de data heen moet gaan.  
-**SensorService -> RouterServise -> VisionService**   
-**SensorService -> RouterService -> AIService**   
-**AIService -> RouterService -> MovementService**
-**SensorService -> RouterServise -> Logger -> HTTPService**   
+**SensorService -> RouterServise -> VisionService**     
+**SensorService -> RouterService -> AIService**     
+**AIService -> RouterService -> MovementService**       
+**SensorService -> RouterServise -> Logger -> HTTPService**    
