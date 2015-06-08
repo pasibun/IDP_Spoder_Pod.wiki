@@ -18,3 +18,11 @@ VisionService -> RouterService -> AIService
 
 AIService bepaald waar de spin heen moet    
 AIService -> RouterServise -> MovementService  
+
+
+## HttpService
+Data wordt opgehaald vanuit een file op de Adruino, dit wordt uitgelezen door de SensorService. Deze data wordt geformatteerd in een Json format door de logger en vervolgens doorgestuurd naar de HttpService.  
+SensorService -> RouterServise -> Logger -> HTTPService
+
+Deze data wordt vervolgens doorgestuurd naar de Webapp  
+HTTPService -> Webapp
