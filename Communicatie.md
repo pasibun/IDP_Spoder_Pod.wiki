@@ -1,12 +1,4 @@
-Welke service communiceren met elkaar.
-
-AIService -> RouterServise -> MovementService
-ControlService -> RouterServise -> AiService
-HTTPService -> Webapp
-MovementService -> Adruino
-SensorService -> RouterServise -> VisionService
-SensorService -> RouterServise -> Logger -> HTTPService
-VisionService -> RouterService -> AIService
+# Welke service communiceren met elkaar.
 
 ## Vision
 Bericht komt binnen vanuit de controller    
@@ -29,11 +21,12 @@ Deze data wordt vervolgens doorgestuurd naar de Webapp
 
 
 ## ControlService 
-De controlService controleert in welke modes de spin zit.
+De controlService controleert in welke modes de spin zit.   
 **ControlService -> RouterServise -> AiService**
 
 
 ## SensorService 
+De SensorService leest een bestand uit die wordt gevuld op de Adruino. Aan de hand van de data wordt er bepaald waar de data heen moet gaan.  
 **SensorService -> RouterServise -> VisionService**
-**SensorService -> RouterServise -> Logger -> HTTPService**
 **SensorService -> RouterService -> AIService**
+**SensorService -> RouterServise -> Logger -> HTTPService**
