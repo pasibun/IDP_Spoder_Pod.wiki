@@ -1,4 +1,4 @@
-# Welke service communiceren met elkaar.
+# De Communicatie
 
 ## Vision
 Bericht komt binnen vanuit de controller    
