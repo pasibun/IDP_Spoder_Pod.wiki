@@ -10,14 +10,14 @@ VisionService -> RouterService -> AIService
 
 ## Vision
 Bericht komt binnen vanuit de controller    
-**SensorService -> RouterServise -> VisionService  **
+**SensorService -> RouterServise -> VisionService**
 
 Vision doet zijn kunstje en stuurt de gegevens door aan de AIService     
-**VisionService -> Camera Script  **
-**VisionService -> RouterService -> AIService  **
+**VisionService -> Camera Script**
+**VisionService -> RouterService -> AIService**
 
 AIService bepaald waar de spin heen moet    
-**AIService -> RouterServise -> MovementService  **
+**AIService -> RouterServise -> MovementService**
 
 
 ## HttpService
@@ -30,7 +30,7 @@ Deze data wordt vervolgens doorgestuurd naar de Webapp
 
 ## ControlService 
 De controlService controleert in welke modes de spin zit.
-** ControlService -> RouterServise -> AiService **
+** ControlService -> RouterServise -> AiService**
 
 
 ## SensorService 
