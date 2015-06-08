@@ -30,10 +30,10 @@ Deze data wordt vervolgens doorgestuurd naar de Webapp
 
 ## ControlService 
 De controlService controleert in welke modes de spin zit.
-** ControlService -> RouterServise -> AiService**
+**ControlService -> RouterServise -> AiService**
 
 
 ## SensorService 
-SensorService -> RouterServise -> VisionService
-SensorService -> RouterServise -> Logger -> HTTPService
-SensorService -> RouterService -> AIService
+**SensorService -> RouterServise -> VisionService**
+**SensorService -> RouterServise -> Logger -> HTTPService**
+**SensorService -> RouterService -> AIService**
