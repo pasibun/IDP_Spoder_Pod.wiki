@@ -1,4 +1,4 @@
-Types id:
+Type values:
 
 * 0; Wordt gebruikt voor Debugging
 * 1; Wordt gebruikt voor Movements
